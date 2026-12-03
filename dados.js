@@ -249,7 +249,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 13,
@@ -333,7 +333,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 17,
@@ -396,7 +396,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 20,
@@ -564,7 +564,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 28,
@@ -732,7 +732,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 36,
@@ -795,7 +795,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 39,
@@ -1005,7 +1005,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 49,
@@ -1173,7 +1173,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 57,
@@ -1278,7 +1278,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 62,
@@ -1341,7 +1341,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 65,
@@ -1383,7 +1383,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 67,
@@ -15285,7 +15285,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Apensado, art. 28 da LEF"
   },
   {
     "id": 732,
