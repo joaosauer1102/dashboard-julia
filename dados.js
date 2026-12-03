@@ -48,7 +48,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "CZ COMÉRCIO DE MÓVEIS LTDA",
     "parte": "Superintendente da Receita Estadual de Alagoas (IMPETRADO)",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "AL",
     "comarca": "MACEIO",
     "juizo": "16ª VARA CÍVEL",
@@ -121,7 +121,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -226,7 +226,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -268,7 +268,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -289,7 +289,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -352,7 +352,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -457,7 +457,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -646,7 +646,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -667,7 +667,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -688,7 +688,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -751,7 +751,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -856,7 +856,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -940,7 +940,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -961,7 +961,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -1024,7 +1024,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -1402,7 +1402,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -1423,7 +1423,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -1539,7 +1539,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "PAULO MANOEL DA SILVA (EXEQUENTE)",
-    "status_proc": "Ativo",
+    "status_proc": "Suspenso",
     "uf": "SP",
     "comarca": "OSASCO",
     "juizo": "08ª VARA CÍVEL",
@@ -1551,7 +1551,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Aguardando ocorrer a prescrição intercorrente"
   },
   {
     "id": 77,
@@ -1612,7 +1612,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -1623,7 +1623,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "KARLA ALMEIDA SANCHES (AUTOR)",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "BA",
     "comarca": "SALVADOR",
     "juizo": "NÃO INFORMADO",
@@ -1633,7 +1633,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "NDA",
     "resumo": "",
     "andamento": ""
   },
@@ -1707,7 +1707,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "Abulbahg Moveis Comercio Importacao e Exportação - Eireli (EXECUTADO)",
-    "status_proc": "Ativo",
+    "status_proc": "Suspenso",
     "uf": "SP",
     "comarca": "SUZANO",
     "juizo": "03ª VARA CÍVEL",
@@ -1719,7 +1719,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Somos os Exequentes"
   },
   {
     "id": 85,
@@ -1749,7 +1749,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "Andréia Aparecida Silva Mathias (AUTOR)",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "SP",
     "comarca": "RIBEIRAO PRETO",
     "juizo": "06ª VARA CÍVEL",
@@ -1759,7 +1759,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "NDA",
     "resumo": "",
     "andamento": ""
   },
@@ -1780,7 +1780,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -1801,7 +1801,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2085,7 +2085,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "ELECTRA COMERCIALIZADROA DE ENERGIA LTDA (AUTOR)",
-    "status_proc": "Ativo",
+    "status_proc": "Suspenso",
     "uf": "RS",
     "comarca": "BENTO GONÇALVES",
     "juizo": "01ª VARA CÍVEL",
@@ -2095,7 +2095,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2242,7 +2242,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2263,7 +2263,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2274,7 +2274,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Recurso",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "UPPER FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS II (RÉU)",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "RS",
     "comarca": "BENTO GONÇALVES",
     "juizo": "02ª VARA CÍVEL",
@@ -2284,7 +2284,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "NDA",
     "resumo": "",
     "andamento": ""
   },
@@ -2305,7 +2305,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2347,7 +2347,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2557,7 +2557,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2641,7 +2641,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2704,7 +2704,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2788,7 +2788,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -2799,7 +2799,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "COZY INDUSTRIA E COMERCIO DE MOVEIS LTDA - ME",
     "parte": "TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO GRANDE DO SUL / TJRS    (REQUERENTE)",
-    "status_proc": "Ativo",
+    "status_proc": "Suspenso",
     "uf": "RS",
     "comarca": "PORTO ALEGRE",
     "juizo": "NÃO INFORMADO",
@@ -2809,7 +2809,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "NDA",
     "resumo": "",
     "andamento": ""
   },
@@ -8364,7 +8364,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "CZ COMERCIO DE MOVEIS LTDA",
     "parte": "MARCONI DE ARAUJO SANTOS JUNIOR",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "RJ",
     "comarca": "Cabo Frio",
     "juizo": "",
@@ -8374,7 +8374,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "NDA",
     "resumo": "",
     "andamento": ""
   },
@@ -8385,7 +8385,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "CZ COMERCIO DE MOVEIS LTDA",
     "parte": "RODRIGO SILVA DE OLIVEIRA",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "RJ",
     "comarca": "Rio de Janeiro",
     "juizo": "",
@@ -8395,7 +8395,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "NDA",
     "resumo": "",
     "andamento": ""
   },
@@ -15031,7 +15031,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -15073,7 +15073,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -15094,7 +15094,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
