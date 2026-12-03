@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ditália Legal Analytics — Dashboard v1.7.9</title>
+  <title>Ditália Legal Analytics — Dashboard v1.8.0</title>
   
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -84,7 +84,7 @@
           <h1 class="text-xl font-bold tracking-tight font-serif text-gray-900 dark:text-white">Ditália Legal Analytics</h1>
           <p class="text-[13px] font-medium text-gray-500 dark:text-gray-400">
             Gestão de Processos — Dra. Julia Linhares 
-            <span class="ml-2 px-1.5 py-0.5 rounded-full bg-gray-200 dark:bg-white/10 text-gray-700 dark:text-gray-300 text-[10px] font-bold">v1.7.9</span>
+            <span class="ml-2 px-1.5 py-0.5 rounded-full bg-gray-200 dark:bg-white/10 text-gray-700 dark:text-gray-300 text-[10px] font-bold">v1.8.0</span>
           </p>
         </div>
       </div>
@@ -187,6 +187,7 @@
               <option value="Trabalhista">Trabalhista</option>
               <option value="Tributário">Tributário</option>
               <option value="Reestruturação">Reestruturação</option>
+              <option value="JEC">JEC</option>
             </select>
           </div>
           <div class="flex-1 min-w-[120px]">
@@ -267,14 +268,14 @@
         </div>
 
         <div class="max-h-[600px] overflow-y-auto overflow-x-auto custom-scroll border rounded-xl border-gray-200 dark:border-white/10">
-          <table class="w-full text-left border-collapse min-w-[1200px] table-fixed">
+          <table class="w-full text-left border-collapse min-w-[1100px] table-fixed">
             <thead class="sticky top-0 z-20 text-[11px] uppercase tracking-wider border-b bg-gray-50 text-gray-500 border-gray-200 dark:bg-black dark:text-gray-400 dark:border-white/10">
               <tr>
                 <th class="py-3 px-4 sortable font-semibold w-[90px]" onclick="sortData('status_proc')">Status ↕</th>
-                <th class="py-3 px-4 sortable font-semibold w-[110px]" onclick="sortData('data_prazo')">Prazo / Venc. ↕</th>
+                <th class="py-3 px-4 sortable font-semibold w-[100px]" onclick="sortData('data_prazo')">Prazo ↕</th>
                 <th class="py-3 px-4 sortable font-semibold w-[200px]" onclick="sortData('cnj')">Nº do Processo ↕</th>
                 <th class="py-3 px-4 sortable font-semibold w-[140px]" onclick="sortData('materia')">Matéria / Tipo ↕</th>
-                <th class="py-3 px-4 sortable font-semibold w-[180px]" onclick="sortData('uf')">UF / Vara ↕</th>
+                <th class="py-3 px-4 sortable font-semibold w-[160px]" onclick="sortData('uf')">UF / Vara ↕</th>
                 <th class="py-3 px-4 sortable font-semibold" onclick="sortData('cliente')">Cliente ↕</th>
                 <th class="py-3 px-4 sortable font-semibold" onclick="sortData('parte')">Parte Contrária ↕</th>
                 <th class="py-3 px-4 sortable font-semibold text-center w-[70px]" onclick="sortData('habilitado')">Hab ↕</th>
@@ -404,6 +405,7 @@
               <option value="Trabalhista">Trabalhista</option>
               <option value="Tributário">Tributário</option>
               <option value="Reestruturação">Reestruturação</option>
+              <option value="JEC">JEC</option>
             </select>
           </div>
           <div>
@@ -506,8 +508,8 @@
     }
 
     function getInitialDataset() {
-      // Nova chave v1_7_9
-      const saved = localStorage.getItem('ditalia_processes_v1_7_9');
+      // Nova chave v1_8_0 para garantir que o Chrome busca as exclusoes e adicoes recentes
+      const saved = localStorage.getItem('ditalia_processes_v1_8_0');
       if (saved) {
         try {
           const parsed = JSON.parse(saved);
@@ -518,10 +520,9 @@
       const baseData = typeof DADOS_REAIS_DITALIA !== 'undefined' ? [...DADOS_REAIS_DITALIA] : [];
       
       return baseData.map(p => {
-        let area = 'Cível';
+        let area = p.materia || 'Cível';
         if (p.cnj && p.cnj.includes('.5.')) area = 'Trabalhista';
         else if (p.acao && p.acao.toLowerCase().includes('fiscal')) area = 'Tributário';
-        else if (p.materia) area = p.materia;
         
         let tipoAcao = p.tipo_acao || 'Conhecimento';
         if (tipoAcao === 'Recursão' || tipoAcao === 'Recursal') tipoAcao = 'Recurso';
@@ -841,7 +842,7 @@
         ALL_PROCESSES.unshift(dataObj);
       }
 
-      localStorage.setItem('ditalia_processes_v1_7_9', JSON.stringify(ALL_PROCESSES));
+      localStorage.setItem('ditalia_processes_v1_8_0', JSON.stringify(ALL_PROCESSES));
       closeModal();
       populateSelectFilters();
       applyFilters();
@@ -916,7 +917,7 @@
       }
 
       // 3. Gráfico de Volume por Matéria
-      const matCounts = { 'Cível': 0, 'Trabalhista': 0, 'Tributário': 0, 'Reestruturação': 0 };
+      const matCounts = { 'Cível': 0, 'Trabalhista': 0, 'Tributário': 0, 'Reestruturação': 0, 'JEC': 0 };
       ALL_PROCESSES.forEach(p => { if(matCounts[p.materia] !== undefined) matCounts[p.materia]++; });
       
       const elChartMateria = document.getElementById('chartMateria');
@@ -924,8 +925,8 @@
         charts.materia = new Chart(elChartMateria, {
           type: 'bar',
           data: {
-            labels: ['Cível', 'Trabalhista', 'Tributário', 'Reestruturação'],
-            datasets: [{ data: [matCounts['Cível'], matCounts['Trabalhista'], matCounts['Tributário'], matCounts['Reestruturação']], backgroundColor: barColor, borderRadius: 8, barThickness: 24 }]
+            labels: ['Cível', 'Trabalhista', 'Tributário', 'Reestruturação', 'JEC'],
+            datasets: [{ data: [matCounts['Cível'], matCounts['Trabalhista'], matCounts['Tributário'], matCounts['Reestruturação'], matCounts['JEC']], backgroundColor: barColor, borderRadius: 8, barThickness: 24 }]
           },
           options: { 
             indexAxis: 'y', 

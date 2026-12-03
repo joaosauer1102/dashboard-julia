@@ -1470,27 +1470,6 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 71,
-    "cnj": "0004140-74.2009.8.17.0370",
-    "materia": "Cível",
-    "tipo_acao": "Conhecimento",
-    "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
-    "parte": "MOBILIA LTDA (AUTOR)",
-    "status_proc": "Ativo",
-    "uf": "PE",
-    "comarca": "CABO DE SANTO AGOSTINHO",
-    "juizo": "04ª VARA CÍVEL",
-    "sistema": "PJE",
-    "data_ajuizamento": "2009-06-16",
-    "valor": 0.0,
-    "resp": "Julia Linhares",
-    "dab": "NAO",
-    "data_prazo": "",
-    "habilitado": "NAO",
-    "resumo": "",
-    "andamento": ""
-  },
-  {
     "id": 72,
     "cnj": "0005483-71.2021.8.26.0229",
     "materia": "Cível",
@@ -1550,27 +1529,6 @@ const DADOS_REAIS_DITALIA = [
     "dab": "NAO",
     "data_prazo": "",
     "habilitado": "SIM",
-    "resumo": "",
-    "andamento": ""
-  },
-  {
-    "id": 75,
-    "cnj": "0015113-31.2009.8.26.0114",
-    "materia": "Cível",
-    "tipo_acao": "Conhecimento",
-    "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
-    "parte": "ELETROMOVEIS COLOMBINI LTDA (AUTOR)",
-    "status_proc": "Ativo",
-    "uf": "SP",
-    "comarca": "ARARAS",
-    "juizo": "03ª VARA CÍVEL",
-    "sistema": "E-SAJ",
-    "data_ajuizamento": "2009-12-30",
-    "valor": 100000.0,
-    "resp": "Julia Linhares",
-    "dab": "NAO",
-    "data_prazo": "",
-    "habilitado": "NAO",
     "resumo": "",
     "andamento": ""
   },
@@ -8484,27 +8442,6 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 405,
-    "cnj": "Número CNJbent",
-    "materia": "Cível",
-    "tipo_acao": "Recurso",
-    "cliente": "Ditália Móveis Industrial Ltda",
-    "parte": "LUCIANE LUIZA TOMASI",
-    "status_proc": "Ativo",
-    "uf": "RS",
-    "comarca": "Bento Gonçalves",
-    "juizo": "",
-    "sistema": "",
-    "data_ajuizamento": "",
-    "valor": 0,
-    "resp": "Julia Linhares",
-    "dab": "NAO",
-    "data_prazo": "",
-    "habilitado": "NAO",
-    "resumo": "",
-    "andamento": ""
-  },
-  {
     "id": 406,
     "cnj": "0000220-93.2014.5.04.0511",
     "materia": "Trabalhista",
@@ -15341,7 +15278,7 @@ const DADOS_REAIS_DITALIA = [
     "comarca": "BENTO GONÇALVES",
     "juizo": "1 VARA CÍVEL",
     "sistema": "EPROC",
-    "data_ajuizamento": "18/02/2021 ",
+    "data_ajuizamento": "18/02/2021 ",
     "valor": 24308.97,
     "resp": "Julia Linhares",
     "dab": "NAO",
@@ -15362,7 +15299,7 @@ const DADOS_REAIS_DITALIA = [
     "comarca": "BENTO GONÇALVES",
     "juizo": "2 VARA DO TRABALHO",
     "sistema": "PJE",
-    "data_ajuizamento": "24/09/2026 ",
+    "data_ajuizamento": "24/09/2026 ",
     "valor": 154200.0,
     "resp": "Julia Linhares",
     "dab": "NAO",
@@ -15415,6 +15352,48 @@ const DADOS_REAIS_DITALIA = [
   },
   {
     "id": 735,
+    "cnj": "5001257-95.2023.8.21.0005",
+    "materia": "Cível",
+    "tipo_acao": "Conhecimento",
+    "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
+    "parte": "A INFORMAR",
+    "status_proc": "Ativo",
+    "uf": "RS",
+    "comarca": "",
+    "juizo": "",
+    "sistema": "",
+    "data_ajuizamento": "",
+    "valor": 0,
+    "resp": "Julia Linhares",
+    "dab": "NAO",
+    "data_prazo": "",
+    "habilitado": "NDA",
+    "resumo": "",
+    "andamento": ""
+  },
+  {
+    "id": 736,
+    "cnj": "0021945-18.2026.5.04.0512",
+    "materia": "Trabalhista",
+    "tipo_acao": "Conhecimento",
+    "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
+    "parte": "A INFORMAR",
+    "status_proc": "Ativo",
+    "uf": "RS",
+    "comarca": "",
+    "juizo": "",
+    "sistema": "",
+    "data_ajuizamento": "",
+    "valor": 0,
+    "resp": "Julia Linhares",
+    "dab": "NAO",
+    "data_prazo": "",
+    "habilitado": "NDA",
+    "resumo": "",
+    "andamento": ""
+  },
+  {
+    "id": 737,
     "cnj": "0000074-52.2014.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15435,7 +15414,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 736,
+    "id": 738,
     "cnj": "0000163-46.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15456,7 +15435,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 737,
+    "id": 739,
     "cnj": "0000164-31.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15477,7 +15456,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 738,
+    "id": 740,
     "cnj": "0000228-41.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15498,7 +15477,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 739,
+    "id": 741,
     "cnj": "0000300-28.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15519,7 +15498,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 740,
+    "id": 742,
     "cnj": "0000355-08.2014.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15540,7 +15519,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 741,
+    "id": 743,
     "cnj": "0000381-11.2011.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15561,7 +15540,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 742,
+    "id": 744,
     "cnj": "0000564-42.2012.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Recurso",
@@ -15582,7 +15561,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 743,
+    "id": 745,
     "cnj": "0000592-76.2013.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Recurso",
@@ -15603,7 +15582,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 744,
+    "id": 746,
     "cnj": "0000847-05.2011.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15624,7 +15603,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 745,
+    "id": 747,
     "cnj": "0000852-27.2011.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15645,7 +15624,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 746,
+    "id": 748,
     "cnj": "0000972-62.2014.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15666,7 +15645,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 747,
+    "id": 749,
     "cnj": "0001087-91.2011.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15687,7 +15666,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 748,
+    "id": 750,
     "cnj": "0001102-26.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15708,7 +15687,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 749,
+    "id": 751,
     "cnj": "0001103-11.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15729,28 +15708,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 750,
-    "cnj": "0001103-11.2012.5.04.0511",
-    "materia": "Trabalhista",
-    "tipo_acao": "Execução",
-    "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
-    "parte": "ADELINO DE LARA (AUTOR)",
-    "status_proc": "Suspenso",
-    "uf": "RS",
-    "comarca": "BENTO GONÇALVES",
-    "juizo": "01ª VARA DO TRABALHO",
-    "sistema": "E-PROC",
-    "data_ajuizamento": "2022-03-14",
-    "valor": 290000.0,
-    "resp": "Julia Linhares",
-    "dab": "NAO",
-    "data_prazo": "",
-    "habilitado": "NAO",
-    "resumo": "",
-    "andamento": ""
-  },
-  {
-    "id": 751,
+    "id": 752,
     "cnj": "0001144-75.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15771,7 +15729,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 752,
+    "id": 753,
     "cnj": "0001162-67.2010.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15792,7 +15750,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 753,
+    "id": 754,
     "cnj": "0001165-22.2010.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15813,7 +15771,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 754,
+    "id": 755,
     "cnj": "0001166-07.2010.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15834,7 +15792,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 755,
+    "id": 756,
     "cnj": "0001190-32.2010.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Recurso",
@@ -15855,7 +15813,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 756,
+    "id": 757,
     "cnj": "0001207-32.2014.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15876,7 +15834,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 757,
+    "id": 758,
     "cnj": "0001271-47.2011.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15897,7 +15855,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 758,
+    "id": 759,
     "cnj": "0001287-98.2011.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15918,7 +15876,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 759,
+    "id": 760,
     "cnj": "0001294-56.2012.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15939,7 +15897,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 760,
+    "id": 761,
     "cnj": "0001323-74.2010.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Conhecimento",
@@ -15960,7 +15918,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 761,
+    "id": 762,
     "cnj": "0001328-96.2010.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -15981,7 +15939,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 762,
+    "id": 763,
     "cnj": "0001400-52.2011.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16002,7 +15960,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 763,
+    "id": 764,
     "cnj": "0001530-76.2010.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16023,7 +15981,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 764,
+    "id": 765,
     "cnj": "0001538-53.2010.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Recurso",
@@ -16044,7 +16002,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 765,
+    "id": 766,
     "cnj": "0001558-07.2011.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Recurso",
@@ -16065,7 +16023,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 766,
+    "id": 767,
     "cnj": "0001948-06.2013.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16086,7 +16044,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 767,
+    "id": 768,
     "cnj": "0020093-79.2014.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16107,7 +16065,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 768,
+    "id": 769,
     "cnj": "0020105-46.2021.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16128,7 +16086,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 769,
+    "id": 770,
     "cnj": "0020106-31.2021.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16149,7 +16107,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 770,
+    "id": 771,
     "cnj": "0020164-34.2021.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16170,7 +16128,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 771,
+    "id": 772,
     "cnj": "0020220-75.2018.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Conhecimento",
@@ -16191,7 +16149,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 772,
+    "id": 773,
     "cnj": "0020302-11.2015.5.04.0512",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16212,7 +16170,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 773,
+    "id": 774,
     "cnj": "0020317-70.2021.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Conhecimento",
@@ -16233,7 +16191,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 774,
+    "id": 775,
     "cnj": "0020330-45.2016.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16254,7 +16212,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 775,
+    "id": 776,
     "cnj": "0020334-53.2014.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16275,7 +16233,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 776,
+    "id": 777,
     "cnj": "0020395-35.2019.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16296,7 +16254,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 777,
+    "id": 778,
     "cnj": "0020400-23.2020.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Execução",
@@ -16317,7 +16275,7 @@ const DADOS_REAIS_DITALIA = [
     "andamento": ""
   },
   {
-    "id": 778,
+    "id": 779,
     "cnj": "0020401-13.2017.5.04.0511",
     "materia": "Trabalhista",
     "tipo_acao": "Conhecimento",
@@ -16334,27 +16292,6 @@ const DADOS_REAIS_DITALIA = [
     "dab": "NAO",
     "data_prazo": "",
     "habilitado": "NDA",
-    "resumo": "",
-    "andamento": ""
-  },
-  {
-    "id": 779,
-    "cnj": "0020519.86-2017.5.04.0511",
-    "materia": "Trabalhista",
-    "tipo_acao": "Execução",
-    "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
-    "parte": "LUCIANA DA CONCEICAO FREIRE (AUTOR)",
-    "status_proc": "Suspenso",
-    "uf": "RS",
-    "comarca": "BENTO GONÇALVES",
-    "juizo": "01ª VARA DO TRABALHO",
-    "sistema": "",
-    "data_ajuizamento": "2017-03-21",
-    "valor": 986225.0,
-    "resp": "Julia Linhares",
-    "dab": "NAO",
-    "data_prazo": "",
-    "habilitado": "NAO",
     "resumo": "",
     "andamento": ""
   },
