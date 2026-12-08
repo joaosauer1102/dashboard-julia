@@ -195,7 +195,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "DITALIA PRODUCAO E LOGISTICA LTDA",
     "parte": "NÃO INFORMADO -  (AUTOR)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "CAXIAS DO SUL",
     "juizo": "NÃO INFORMADO",
@@ -205,9 +205,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 11,
@@ -711,7 +711,7 @@ const DADOS_REAIS_DITALIA = [
     "data_prazo": "",
     "habilitado": "NAO",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Aguardar a prescrição intercorrente: 08/06/2027. Tem ICCP instaurado, se as CDAS forem arroladas vamos nos habilitar normalmente e ratificar a necessidade de suspensão da execução, só que por conta da falência"
   },
   {
     "id": 35,
@@ -825,7 +825,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "UNIÃO - FAZENDA NACIONAL (AUTOR)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "CAXIAS DO SUL",
     "juizo": "VARA FEDERAL",
@@ -835,9 +835,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 41,
@@ -1035,7 +1035,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "UNIÃO - FAZENDA NACIONAL (EXEQUENTE)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "CAXIAS DO SUL",
     "juizo": "04ª  VARA FEDERAL",
@@ -1045,9 +1045,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 51,
@@ -1056,7 +1056,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMETRO (EXEQUENTE)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "CAXIAS DO SUL",
     "juizo": "04ª  VARA FEDERAL",
@@ -1066,9 +1066,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 52,
@@ -1224,7 +1224,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "UNIÃO - FAZENDA NACIONAL (EXEQUENTE)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "CAXIAS DO SUL",
     "juizo": "04ª  VARA FEDERAL",
@@ -1234,9 +1234,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 60,
@@ -1455,7 +1455,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "VALER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS (EXEQUENTE)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "SP",
     "comarca": "SÃO PAULO",
     "juizo": "04ª VARA CÍVEL",
@@ -1465,9 +1465,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 72,
@@ -1728,7 +1728,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "VALER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS (AUTOR)",
-    "status_proc": "Suspenso",
+    "status_proc": "Baixado",
     "uf": "SP",
     "comarca": "SÃO PAULO",
     "juizo": "04ª VARA CÍVEL",
@@ -1738,7 +1738,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "NDA",
     "resumo": "",
     "andamento": ""
   },
@@ -2463,7 +2463,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Cumprimento de Sentença",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "ROSSI, MAFFINI, MILMAN & GRANDO ADVOGADOS (EXEQUENTE)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "BENTO GONÇALVES",
     "juizo": "03ª VARA CÍVEL",
@@ -2473,9 +2473,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 121,
@@ -2526,7 +2526,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Execução",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
     "parte": "UPPER FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS II (AUTOR)",
-    "status_proc": "Suspenso",
+    "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "BENTO GONÇALVES",
     "juizo": "02ª VARA CÍVEL",
@@ -2536,9 +2536,9 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NAO",
+    "habilitado": "SIM",
     "resumo": "",
-    "andamento": ""
+    "andamento": "Estava suspenso até nos habilitarmos"
   },
   {
     "id": 124,
@@ -8343,7 +8343,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "CZ COMERCIO DE MOVEIS LTDA",
     "parte": "FELIPPE DE MELLO PATIU",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "RJ",
     "comarca": "Niterói",
     "juizo": "",
@@ -15147,7 +15147,7 @@ const DADOS_REAIS_DITALIA = [
     "tipo_acao": "Conhecimento",
     "cliente": "CZ COMERCIO DE MOVEIS LTDA",
     "parte": "JONATAS ALVES DE OLIVEIRA",
-    "status_proc": "Ativo",
+    "status_proc": "Baixado",
     "uf": "PE",
     "comarca": "JABOATÃO DOS GUARARAPES",
     "juizo": "5 JUIZADO ESPECIAL CIVEL",
@@ -15353,10 +15353,10 @@ const DADOS_REAIS_DITALIA = [
   {
     "id": 735,
     "cnj": "5001257-95.2023.8.21.0005",
-    "materia": "Cível",
+    "materia": "Tributário",
     "tipo_acao": "Conhecimento",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
-    "parte": "A INFORMAR",
+    "parte": "ESTADO DO RIO GRANDE DO SUL",
     "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "",
@@ -15367,7 +15367,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NDA",
+    "habilitado": "SIM",
     "resumo": "",
     "andamento": ""
   },
@@ -15377,7 +15377,7 @@ const DADOS_REAIS_DITALIA = [
     "materia": "Trabalhista",
     "tipo_acao": "Conhecimento",
     "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
-    "parte": "A INFORMAR",
+    "parte": "FELIPE EMANUEL ALBORNOZ",
     "status_proc": "Ativo",
     "uf": "RS",
     "comarca": "",
@@ -15388,7 +15388,7 @@ const DADOS_REAIS_DITALIA = [
     "resp": "Julia Linhares",
     "dab": "NAO",
     "data_prazo": "",
-    "habilitado": "NDA",
+    "habilitado": "NAO",
     "resumo": "",
     "andamento": ""
   },
@@ -17489,6 +17489,27 @@ const DADOS_REAIS_DITALIA = [
     "dab": "NAO",
     "data_prazo": "",
     "habilitado": "NDA",
+    "resumo": "",
+    "andamento": ""
+  },
+  {
+    "id": 837,
+    "cnj": "5189763-62.2026.8.21.0001",
+    "materia": "Cível",
+    "tipo_acao": "Conhecimento",
+    "cliente": "DITALIA MOVEIS INDUSTRIAL LTDA",
+    "parte": "A INFORMAR",
+    "status_proc": "Baixado",
+    "uf": "RS",
+    "comarca": "",
+    "juizo": "",
+    "sistema": "",
+    "data_ajuizamento": "",
+    "valor": 0,
+    "resp": "Julia Linhares",
+    "dab": "NAO",
+    "data_prazo": "",
+    "habilitado": "NAO",
     "resumo": "",
     "andamento": ""
   }
